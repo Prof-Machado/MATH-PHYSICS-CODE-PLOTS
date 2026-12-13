@@ -1,0 +1,8 @@
+Name	Value	x (cm)	Density	Shaded
+mu (cm)	170	130	=NORM.DIST(C2,mu,sd,FALSE)	=IF(AND(C2>=a,C2<=b),D2,0)
+sd (cm)	10	131	=NORM.DIST(C3,mu,sd,FALSE)	=IF(AND(C3>=a,C3<=b),D3,0)
+a (cm)	160	132	=NORM.DIST(C4,mu,sd,FALSE)	=IF(AND(C4>=a,C4<=b),D4,0)
+b (cm)	185	133	=NORM.DIST(C5,mu,sd,FALSE)	=IF(AND(C5>=a,C5<=b),D5,0)
+P(a<X<b)	=NORM.DIST(b,mu,sd,TRUE)\n-NORM.DIST(a,mu,sd,TRUE)	134	=NORM.DIST(C6,mu,sd,FALSE)	=IF(AND(C6>=a,C6<=b),D6,0)
+		135	=NORM.DIST(C7,mu,sd,FALSE)	=IF(AND(C7>=a,C7<=b),D7,0)
+		136	=NORM.DIST(C8,mu,sd,FALSE)	=IF(AND(C8>=a,C8<=b),D8,0)

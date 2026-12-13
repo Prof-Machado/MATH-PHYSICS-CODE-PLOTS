@@ -1,0 +1,4 @@
+Equation	I1	I2	I3	RHS (V)		Branch	I (A)
+KCL node	1	-1	-1	0		I1	=INDEX(MMULT(MINVERSE($B$2:$D$4),$E$2:$E$4),1)
+KVL loop 1	2	4	0	12		I2	=INDEX(MMULT(MINVERSE($B$2:$D$4),$E$2:$E$4),2)
+KVL loop 2	0	4	-6	3		I3	=INDEX(MMULT(MINVERSE($B$2:$D$4),$E$2:$E$4),3)
