@@ -1,4 +1,16 @@
-# math-physics-code-plots
+# **MATH PHYSICS CODE PLOTS**
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=30&duration=3000&color=0A66C2&center=true&vCenter=true&width=900&lines=Math+%2B+Physics+Code+Plots;Python+%7C+MATLAB+%7C+Wolfram+%7C+Excel;One+post%2C+one+plot"/>
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Python-Matplotlib-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/MATLAB-Numerics-E16737?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Wolfram-Language-DD1100?style=for-the-badge&logo=wolfram" />
+<img src="https://img.shields.io/badge/Excel-Formulas-217346?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Posts-Tue%20%7C%20Thu-0A66C2?style=for-the-badge&logo=linkedin" />
+</p>
+
 
 Short, runnable solutions to math and physics problems in Python, MATLAB, Wolfram Language and Excel, each with the plot it generates. One folder per LinkedIn post.
 
@@ -48,3 +60,18 @@ Create `posts/YYYY-MM-DD-topic-tool/` with the code, images and a `README.md` wh
 ## License
 
 MIT. See [LICENSE](LICENSE).
+<!-- REPOS -->
+---
+
+## Repositories
+
+| Topic | Repository | What it is |
+|---|---|---|
+| Site | [linkstree](https://github.com/Prof-Machado/linkstree) | LinkTree + Portfolio · OEFCI, ISS, KUBRIK |
+| LinkedIn posts | **math-physics-code-plots** (this one) | Short code + plot · Tue/Thu |
+| LinkedIn posts | [math-physics-js-animations](https://github.com/Prof-Machado/math-physics-js-animations) | HTML/CSS/JS animations · Sat |
+| LinkedIn posts | [physics-chemeng-simulations-tables](https://github.com/Prof-Machado/physics-chemeng-simulations-tables) | Simulations + table · Sun |
+| Computational physics and math | [OCTAVE_CODES-PHYSICS](https://github.com/Prof-Machado/OCTAVE_CODES-PHYSICS) | Numerical methods in Octave · UFPA |
+| Computational physics and math | [MATHEMATICA_CODES_FUNCTIONS](https://github.com/Prof-Machado/MATHEMATICA_CODES_FUNCTIONS) | Functions in Wolfram Mathematica |
+| HackaTruck MakerSpace | [Desafios-HackaTruck-MakerSpace](https://github.com/Prof-Machado/Desafios-HackaTruck-MakerSpace) | Swift lessons and challenges |
+| HackaTruck MakerSpace | [Hacka.Nutri](https://github.com/Prof-Machado/Hacka.Nutri) | Health app · Swift, AI, IoT |
