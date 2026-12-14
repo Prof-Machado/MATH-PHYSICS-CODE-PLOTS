@@ -1,8 +1,8 @@
 # Newton's law of cooling by Euler's method
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-01-21 · Excel*
+*2027-01-21 · Excel*
 
-Newton's law of cooling calculation in Excel. The formula 'D2-$B$4*(D2-$B$3)*$B$5' applies Euler's method and compares it with the exact solution.
+Newton's law of cooling in Excel. The formula `D2-$B$4*(D2-$B$3)*$B$5` applies Euler's method and compares it with the exact solution.
 
 ![grafico](grafico.png)
 

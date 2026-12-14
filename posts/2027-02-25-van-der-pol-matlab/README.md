@@ -1,8 +1,8 @@
 # Van der Pol limit cycle
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-02-25 · MATLAB*
+*2027-02-25 · MATLAB*
 
-Van der Pol oscillator code in MATLAB. The function 'vanDerPol(mu, y0, tEnd)' shows trajectories from inside and outside converging to the same limit cycle.
+Van der Pol oscillator in MATLAB. The function `vanDerPol(mu, y0, tEnd)` shows trajectories from inside and outside converging to the same limit cycle.
 
 ![grafico](grafico.png)
 

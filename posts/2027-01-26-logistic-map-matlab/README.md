@@ -1,8 +1,8 @@
 # Logistic map bifurcation diagram
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-01-26 · MATLAB*
+*2027-01-26 · MATLAB*
 
-Logistic map code in MATLAB. The function 'logisticBifurcation(r, x0, nTransient, nKeep)' builds the bifurcation diagram and the period-doubling route to chaos.
+Logistic map in MATLAB. The function `logisticBifurcation(r, x0, nTransient, nKeep)` builds the bifurcation diagram and the period-doubling route to chaos.
 
 ![grafico](grafico.png)
 

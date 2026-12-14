@@ -1,8 +1,8 @@
 # Brachistochrone: cycloid vs. straight line
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-02-16 · Wolfram Language*
+*2027-02-16 · Wolfram Language*
 
-Brachistochrone code in Wolfram Language. The function 'descentTime[{x, y}, {s, s0, s1}]' compares the descent time along a cycloid and a straight line.
+Brachistochrone in Wolfram Language. The function `descentTime[{x, y}, {s, s0, s1}]` compares the descent time along a cycloid and a straight line.
 
 ![grafico](grafico.png)
 

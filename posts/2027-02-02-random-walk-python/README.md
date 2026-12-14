@@ -1,8 +1,8 @@
 # Random walk and diffusion
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-02-02 · Python*
+*2027-02-02 · Python*
 
-Random walk code in Python. The function 'random_walk(walkers, steps, seed)' simulates many walkers and returns the mean squared displacement.
+Random walk in Python. The function `random_walk(walkers, steps, seed)` simulates many walkers and returns the mean squared displacement.
 
 ![grafico](grafico.png)
 

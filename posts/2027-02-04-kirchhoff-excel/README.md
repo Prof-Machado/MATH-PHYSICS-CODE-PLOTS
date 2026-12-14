@@ -1,8 +1,8 @@
 # Kirchhoff circuit solved as a linear system
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-02-04 · Excel*
+*2027-02-04 · Excel*
 
-Kirchhoff circuit calculation in Excel. The formula 'MMULT(MINVERSE(A),b)' solves the node and loop equations and returns the three branch currents.
+Kirchhoff circuit in Excel. The formula `MMULT(MINVERSE(A),b)` solves the node and loop equations and returns the three branch currents.
 
 ![grafico](grafico.png)
 

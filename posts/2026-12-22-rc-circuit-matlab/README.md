@@ -1,8 +1,8 @@
 # RC circuit charging and discharging
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2026-12-22 · MATLAB*
+*2026-12-22 · MATLAB*
 
-RC circuit code in MATLAB. The function 'rcCircuit(R, C, V0, tSwitch, tEnd)' solves the capacitor voltage while the source charges it and then switches off to let it discharge.
+RC circuit in MATLAB. The function `rcCircuit(R, C, V0, tSwitch, tEnd)` solves the capacitor voltage while the source charges it and then switches off to let it discharge.
 
 ![grafico](grafico.png)
 

@@ -1,8 +1,8 @@
 # Lagrange interpolation and Runge's phenomenon
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-02-18 · Python*
+*2027-02-18 · Python*
 
-Lagrange interpolation code in Python. The function 'lagrange(nodes, values, x)' shows Runge's phenomenon with equispaced nodes and its fix with Chebyshev nodes.
+Lagrange interpolation in Python. The function `lagrange(nodes, values, x)` shows Runge's phenomenon with equispaced nodes and its fix with Chebyshev nodes.
 
 ![grafico](grafico.png)
 

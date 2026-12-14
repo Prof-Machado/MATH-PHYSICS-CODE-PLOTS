@@ -1,8 +1,8 @@
 # Fourier series of a square wave
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2026-12-17 · Wolfram Language*
+*2026-12-17 · Wolfram Language*
 
-Fourier series code in Wolfram Language. The function 'squareWaveSeries[x, n]' sums the first n odd harmonics and compares the approximation with the square wave.
+Fourier series in Wolfram Language. The function `squareWaveSeries[x, n]` sums the first n odd harmonics and compares the approximation with the square wave.
 
 ![grafico](grafico.png)
 

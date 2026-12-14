@@ -1,8 +1,8 @@
 # Normal distribution probabilities
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-02-23 · Excel*
+*2027-02-23 · Excel*
 
-Normal distribution calculation in Excel. The formula 'NORM.DIST' gives the probability that a height falls between 160 and 185 cm.
+Normal distribution in Excel. The formula `NORM.DIST` gives the probability that a height falls between 160 and 185 cm.
 
 ![grafico](grafico.png)
 

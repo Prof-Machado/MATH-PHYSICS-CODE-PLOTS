@@ -1,8 +1,8 @@
 # Damped harmonic oscillator
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2026-11-29 · Wolfram Language*
+*2026-11-29 · Wolfram Language*
 
-Damped harmonic oscillator code in Wolfram Language. The function 'oscillator[ζ, ω]' solves the equation and compares the underdamped, critically damped and overdamped regimes.
+Damped harmonic oscillator in Wolfram Language. The function `oscillator[ζ, ω]` solves the equation and compares the underdamped, critically damped and overdamped regimes.
 
 ![grafico](grafico.png)
 

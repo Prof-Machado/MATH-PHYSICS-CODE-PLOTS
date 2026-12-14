@@ -1,8 +1,8 @@
 # Charged particle in a magnetic field
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-02-11 · MATLAB*
+*2027-02-11 · MATLAB*
 
-Charged particle code in MATLAB. The function 'chargedParticle(q, m, B, v0, tEnd)' integrates the Lorentz force and traces the helical path of a proton.
+Charged particle in MATLAB. The function `chargedParticle(q, m, B, v0, tEnd)` integrates the Lorentz force and traces the helical path of a proton.
 
 ![grafico](grafico.png)
 

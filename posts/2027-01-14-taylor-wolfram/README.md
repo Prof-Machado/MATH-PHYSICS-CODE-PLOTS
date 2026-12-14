@@ -1,8 +1,8 @@
 # Taylor series of sin(x)
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-01-14 · Wolfram Language*
+*2027-01-14 · Wolfram Language*
 
-Taylor series code in Wolfram Language. The function 'taylorSin[x, n]' sums the first n terms of the series and compares the approximation with sin(x).
+Taylor series in Wolfram Language. The function `taylorSin[x, n]` sums the first n terms of the series and compares the approximation with sin(x).
 
 ![grafico](grafico.png)
 

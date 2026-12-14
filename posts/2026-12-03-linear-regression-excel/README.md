@@ -1,8 +1,8 @@
 # Linear regression of experimental data
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2026-12-03 · Excel*
+*2026-12-03 · Excel*
 
-Linear regression calculation in Excel. The formula 'LINEST(y, x)' fits a line to the experimental data and returns the slope and intercept.
+Linear regression in Excel. The formula `LINEST(y, x)` fits a line to the experimental data and returns the slope and intercept.
 
 ![grafico](grafico.png)
 

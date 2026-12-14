@@ -1,8 +1,8 @@
 # Lorenz attractor
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-01-12 · MATLAB*
+*2027-01-12 · MATLAB*
 
-Lorenz attractor code in MATLAB. The function 'lorenz(sigma, rho, beta, y0, tspan)' integrates the Lorenz equations and traces the chaotic trajectory in 3D.
+Lorenz attractor in MATLAB. The function `lorenz(sigma, rho, beta, y0, tspan)` integrates the Lorenz equations and traces the chaotic trajectory in 3D.
 
 ![grafico](grafico.png)
 

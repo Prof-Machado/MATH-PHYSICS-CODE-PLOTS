@@ -1,8 +1,8 @@
 # Planetary orbit (two-body problem)
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-01-28 · Wolfram Language*
+*2027-01-28 · Wolfram Language*
 
-Two-body problem code in Wolfram Language. The function 'orbit[r0, v0, tmax]' integrates Newton's law of gravitation and plots planetary orbits.
+Two-body problem in Wolfram Language. The function `orbit[r0, v0, tmax]` integrates Newton's law of gravitation and plots planetary orbits.
 
 ![grafico](grafico.png)
 

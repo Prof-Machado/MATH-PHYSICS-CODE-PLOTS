@@ -1,8 +1,8 @@
 # Numerical integration with Simpson's rule
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2026-12-29 · Excel*
+*2026-12-29 · Excel*
 
-Numerical integration calculation in Excel. The formula 'MAP(n, LAMBDA(n, LET(...)))' applies Simpson's rule to the integral of exp(-x²) for several n and compares it with the exact value.
+Numerical integration in Excel. The formula `MAP(n, LAMBDA(n, LET(...)))` applies Simpson's rule to the integral of exp(-x²) for several n and compares it with the exact value.
 
 ![grafico](grafico.png)
 

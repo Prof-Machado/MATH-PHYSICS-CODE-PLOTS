@@ -1,8 +1,8 @@
 # Monte Carlo estimate of π
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-01-19 · Python*
+*2027-01-19 · Python*
 
-Monte Carlo code in Python. The function 'monte_carlo_pi(n, seed)' estimates π from random points falling inside a quarter circle.
+Monte Carlo in Python. The function `monte_carlo_pi(n, seed)` estimates π from random points falling inside a quarter circle.
 
 ![grafico](grafico.png)
 
