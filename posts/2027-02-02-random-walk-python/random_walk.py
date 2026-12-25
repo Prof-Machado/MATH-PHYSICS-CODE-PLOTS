@@ -5,6 +5,11 @@ plt.rcParams["font.size"] = 14
 
 
 def random_walk(walkers, steps, seed=0):
+    # Symmetric +-1 steps are the discrete analogue of 1D diffusion: each
+    # jump has mean 0 and variance 1, so after n independent steps
+    # Var(x) = E[x^2] = n (since <x>=0). Comparing to the diffusion relation
+    # MSD = 2*D*n identifies D = 1/2 for this unit-step walk (checked below
+    # with a linear fit of the simulated MSD vs n).
     rng = np.random.default_rng(seed)
     jumps = rng.choice([-1, 1], size=(walkers, steps))
     positions = np.hstack([np.zeros((walkers, 1)), np.cumsum(jumps, axis=1)])

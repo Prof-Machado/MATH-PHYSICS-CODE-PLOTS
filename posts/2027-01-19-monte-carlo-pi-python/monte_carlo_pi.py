@@ -5,6 +5,10 @@ plt.rcParams["font.size"] = 14
 
 
 def monte_carlo_pi(n, seed=0):
+    # Points land uniformly in the unit square [0,1]x[0,1]; the quarter-disc
+    # x^2+y^2<=1 has area pi/4, so P(inside) = pi/4 -> pi ~= 4*(hits/n).
+    # cumsum/arange gives the running estimate after each draw, whose error
+    # shrinks as 1/sqrt(N) (classic Monte Carlo rate, visible in the log-x plot).
     rng = np.random.default_rng(seed)
     x, y = rng.random((2, n))
     inside = x**2 + y**2 <= 1

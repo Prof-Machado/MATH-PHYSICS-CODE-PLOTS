@@ -6,13 +6,17 @@ plt.rcParams["font.size"] = 14
 
 
 def projectile(v0, angle, k, g=9.81):
+    # Newton's 2nd law with quadratic air drag: F_drag = -k*m*|v|*v (drag
+    # opposes velocity, magnitude grows with v^2). State s = [x, y, vx, vy];
+    # dividing by mass gives ax = -k*|v|*vx, ay = -g - k*|v|*vy. k=0 recovers
+    # the textbook no-drag parabola, used below as an analytic cross-check.
     theta = np.radians(angle)
 
     def motion(t, s):
         speed = np.hypot(s[2], s[3])
         return [s[2], s[3], -k * speed * s[2], -g - k * speed * s[3]]
 
-    def ground(t, s):
+    def ground(t, s):  # root-find y(t) = 0 to stop integration at landing
         return s[1]
 
     ground.terminal, ground.direction = True, -1

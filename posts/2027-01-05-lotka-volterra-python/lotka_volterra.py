@@ -6,6 +6,12 @@ plt.rcParams["font.size"] = 14
 
 
 def lotka_volterra(alpha, beta, delta, gamma, x0, y0, t_end):
+    # dx/dt = alpha*x - beta*x*y: prey grow exponentially (rate alpha) absent
+    # predators, and are eaten at a rate proportional to encounters x*y.
+    # dy/dt = delta*x*y - gamma*y: predators need prey to reproduce (delta*x*y)
+    # and otherwise die off at rate gamma. This conservative system has no
+    # fixed equilibrium point reached in finite time -> trajectories are closed
+    # orbits in the (x,y) phase plane (right panel), never spiraling in or out.
     def rates(t, s):
         x, y = s
         return [alpha * x - beta * x * y, delta * x * y - gamma * y]

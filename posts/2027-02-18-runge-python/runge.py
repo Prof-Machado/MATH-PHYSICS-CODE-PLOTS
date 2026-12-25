@@ -5,6 +5,9 @@ plt.rcParams.update({"font.size": 14, "axes.grid": True, "grid.alpha": 0.3})
 
 
 def lagrange(nodes, values, x):
+    # Lagrange form: p(x) = sum_j y_j * L_j(x), L_j(x) = prod_{k!=j} (x-x_k)/(x_j-x_k).
+    # Each L_j is 1 at its own node and 0 at every other node, so p interpolates
+    # exactly (y_j) at (x_j) regardless of node spacing.
     total = np.zeros_like(x)
     for j, (xj, yj) in enumerate(zip(nodes, values)):
         others = np.delete(nodes, j)
@@ -12,6 +15,10 @@ def lagrange(nodes, values, x):
     return total
 
 
+# Runge's function: smooth but with poles near the real axis at x=+-i/5,
+# which is what makes high-degree interpolation at equispaced nodes diverge
+# near the endpoints (Runge's phenomenon). Chebyshev nodes cluster near the
+# endpoints and keep the interpolation error bounded as degree grows.
 runge = lambda x: 1 / (1 + 25 * x**2)
 equispaced = lambda n: np.linspace(-1, 1, n + 1)
 chebyshev = lambda n: np.cos((2 * np.arange(n + 1) + 1) * np.pi / (2 * n + 2))
