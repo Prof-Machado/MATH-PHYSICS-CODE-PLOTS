@@ -46,6 +46,16 @@ Author: Manuela Yasmin Menezes Machado · [LinkedIn](https://www.linkedin.com/in
 | 2026-11-29 | [Damped harmonic oscillator](posts/2026-11-29-damped-oscillator-wolfram/) | Wolfram Language | <a href="posts/2026-11-29-damped-oscillator-wolfram/"><img src="posts/2026-11-29-damped-oscillator-wolfram/grafico.png" width="180" alt="Damped harmonic oscillator"></a> |
 <!-- INDEX:END -->
 
+## Índice por tema
+
+| Tema | Posts |
+|---|---|
+| Mecânica e oscilações | [projectile-drag](posts/2026-12-01-projectile-drag-python/), [pendulum](posts/2026-12-08-pendulum-matlab/), [van-der-pol](posts/2027-02-25-van-der-pol-matlab/), [brachistochrone](posts/2027-02-16-brachistochrone-wolfram/), [orbit](posts/2027-01-28-orbit-wolfram/), [damped-oscillator](posts/2026-11-29-damped-oscillator-wolfram/) |
+| Circuitos e eletromagnetismo | [rc-circuit](posts/2026-12-22-rc-circuit-matlab/), [kirchhoff](posts/2027-02-04-kirchhoff-excel/), [charged-particle](posts/2027-02-11-charged-particle-matlab/) |
+| Equações diferenciais e sistemas dinâmicos | [heat-equation](posts/2026-12-15-heat-equation-python/), [lotka-volterra](posts/2027-01-05-lotka-volterra-python/), [logistic-map](posts/2027-01-26-logistic-map-matlab/), [lorenz](posts/2027-01-12-lorenz-matlab/), [cooling-euler](posts/2027-01-21-cooling-euler-excel/) |
+| Métodos numéricos | [newton](posts/2026-12-10-newton-wolfram/), [simpson](posts/2026-12-29-simpson-excel/), [taylor](posts/2027-01-14-taylor-wolfram/), [runge](posts/2027-02-18-runge-python/) |
+| Estatística e dados experimentais | [linear-regression](posts/2026-12-03-linear-regression-excel/), [radioactive-decay](posts/2027-01-07-radioactive-decay-excel/), [normal-distribution](posts/2027-02-23-normal-distribution-excel/), [random-walk](posts/2027-02-02-random-walk-python/), [monte-carlo-pi](posts/2027-01-19-monte-carlo-pi-python/), [fourier](posts/2026-12-17-fourier-wolfram/) |
+
 ## Requirements
 
 Depends on the post: Python 3.10+ (`pip install -r requirements.txt`), MATLAB R2023b or later (base MATLAB), Wolfram Language (`wolframscript` or Mathematica), or Excel 365.
